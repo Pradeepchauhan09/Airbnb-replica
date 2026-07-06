@@ -47,7 +47,14 @@ body{
 .f-info-links a:hover{
     text-decoration: underline;
 }
-.card{
+.listing-link{
+    text-decoration: none;
+}
+.listing-link:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.listing-card{
     border: none !important;
     margin-bottom: 3rem;
 }
@@ -73,4 +80,18 @@ body{
 .btn-dark{
     background-color: #fe424d !important;
     border: none !important;
+}
+.show-img{
+    height: 30vh;
+    border-radius: 10px;
+}
+.btns{
+    display: flex;
+}
+.edit-btn{
+    height: 2.3rem !important;
+}
+.show-card{
+    padding-left: 0%;
+    padding-right: 0%;
 }
